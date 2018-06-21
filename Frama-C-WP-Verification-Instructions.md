@@ -4,7 +4,7 @@
     * We do **not** ensure verification is possible with other versions of Frama-C and WP
 * `cd` into the `GraphBLAS-wp/Verification` directory of your cloned version of the [graphblas-verif](https://github.com/jennalwise/graphblas-verif) repository
 * Run the following command to verify the file of your choice with WP
-    * `frama-c -cpp-extra-args="-I../Include -I../Source" -wp <filename>`
+    * _command coming soon_<!--`frama-c -cpp-extra-args="-I../Include -I../Source" -wp <filename>`-->
     * Files that can be verified:
         * bfs5m.c
         * bfs6.c
